@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RiseHair TLV | FoLix®: הלייזר הראשון בעולם עם אישור FDA להצמחת שיער</title>
+<meta name="description" content="השיער שלך יכול לצמוח בחזרה. FoLix® by Lumenis בקליניקת RiseHair בתל אביב: לייזר לעידוד צמיחת שיער באישור FDA ומשרד הבריאות. בלי מחטים, בלי כדורים, בלי ימי החלמה. אבחון וספירת זקיקים חינם.">
+<link rel="icon" type="image/png" href="assets/logo-risehair-circle-620.png">
+<meta property="og:title" content="RiseHair TLV | FoLix®: הלייזר הראשון בעולם עם אישור FDA להצמחת שיער">
+<meta property="og:description" content="בלי מחטים, בלי כדורים, בלי ימי החלמה. אבחון וספירת זקיקים חינם בבן יהודה 254, תל אביב.">
+<meta property="og:image" content="assets/instagram/clinic-story-DUYe1XaDQeY-1.webp">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dark:#1A1A1A;
+    --dark-2:#242019;
+    --sand:#C8BAA8;
+    --sand-deep:#A8977E;
+    --cream:#FAF8F5;
+    --cream-2:#F1EDE6;
+    --white:#FFFFFF;
+    --ink:#2B2925;
+    --ink-soft:#6B655C;
+    --radius:24px;
+    --shadow:0 18px 50px rgba(26,26,26,.10);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Heebo',sans-serif;background:var(--cream);color:var(--ink);line-height:1.7;font-size:15px;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .container{max-width:1140px;margin:0 auto;padding:0 24px}
+
+  /* ============ BUTTONS ============ */
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 30px;border-radius:999px;font-weight:700;font-size:14.5px;transition:.25s;cursor:pointer;border:2px solid transparent}
+  .btn .arr{font-size:17px;transition:transform .25s}
+  .btn:hover .arr{transform:translateX(-5px)}
+  .btn-sand{background:var(--sand);color:var(--dark)}
+  .btn-sand:hover{background:var(--sand-deep);color:#fff}
+  .btn-dark{background:var(--dark);color:var(--cream)}
+  .btn-dark:hover{background:#000}
+  .btn-ghost-light{border-color:rgba(250,248,245,.5);color:var(--cream);background:transparent}
+  .btn-ghost-light:hover{border-color:var(--sand);color:var(--sand)}
+  .btn-ghost-dark{border-color:rgba(26,26,26,.25);color:var(--dark);background:transparent}
+  .btn-ghost-dark:hover{border-color:var(--dark)}
+
+  /* ============ SECTION TITLES ============ */
+  .sec-title{font-size:clamp(26px,3.6vw,34px);font-weight:800;color:var(--dark);line-height:1.25;position:relative;display:inline-block;margin-bottom:14px}
+  .sec-title::after{content:"";position:absolute;right:0;bottom:-10px;width:62%;height:7px;background:var(--sand);border-radius:4px}
+  .sec-title.center::after{right:50%;transform:translateX(50%)}
+  .sec-head{margin-bottom:52px}
+  .sec-head.center{text-align:center}
+  .sec-sub{color:var(--ink-soft);max-width:640px;margin-top:26px}
+  .sec-head.center .sec-sub{margin-inline:auto}
+  .hl{color:var(--sand-deep)}
+  section{padding:84px 0}
+
+  /* ============ REAL IMAGES ============ */
+  .img-fill{width:100%;height:100%;object-fit:cover;display:block;border-radius:0}
+  .logo-img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+  .foot-logo .logo-img{width:64px;height:64px}
+  .hero-img-wrap{min-height:520px;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden;background:var(--dark-2)}
+  .hero-img-wrap img{width:100%;height:100%;min-height:520px;object-fit:cover;object-position:center top;display:block}
+  .collage-img{position:absolute;inset:0 12% 18% 0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .collage-img img{width:100%;height:100%;object-fit:cover;display:block}
+  .card-media{min-height:210px;position:relative;background:var(--dark-2)}
+  .card-media iframe{width:100%;height:100%;min-height:210px;border:0;display:block}
+  .article-media{min-height:190px;overflow:hidden;border-bottom:2px solid var(--cream-2);background:#fff}
+  .article-media img{width:100%;height:190px;object-fit:cover;display:block}
+  .article-media.contain img{object-fit:contain;padding:12px}
+  .ba-credit{margin-top:26px;text-align:center;font-size:11.5px;color:var(--ink-soft)}
+
+  /* ============ ASSET PLACEHOLDER ============ */
+  .ph{position:relative;background:
+      repeating-linear-gradient(45deg, #EDE7DD 0 14px, #E5DDD0 14px 28px);
+      border:2px dashed var(--sand-deep);border-radius:var(--radius);
+      display:flex;flex-direction:column;align-items:center;justify-content:center;
+      text-align:center;color:#7A6F5E;gap:8px;padding:18px;overflow:hidden}
+  .ph .ph-ico{font-size:30px;opacity:.85}
+  .ph .ph-tag{font-size:10.5px;font-weight:800;letter-spacing:1.5px;background:var(--sand-deep);color:#fff;border-radius:999px;padding:3px 12px}
+  .ph .ph-txt{font-size:12.5px;font-weight:500;line-height:1.5;max-width:230px}
+
+  /* ============ HEADER ============ */
+  header{position:sticky;top:0;z-index:100;background:rgba(250,248,245,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(200,186,168,.35)}
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-mark{width:46px;height:46px;border-radius:50%;background:var(--sand);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+  .logo-mark b{font-size:8.5px;letter-spacing:.8px;color:var(--dark);font-weight:800}
+  .logo-mark span{font-size:5.5px;letter-spacing:.5px;color:var(--dark);margin-top:2px}
+  .logo-name{font-weight:800;letter-spacing:2.5px;font-size:15px;color:var(--dark)}
+  .logo-name small{display:block;font-size:9px;letter-spacing:2px;font-weight:500;color:var(--ink-soft)}
+  nav ul{display:flex;list-style:none;gap:30px;align-items:center}
+  nav a{font-size:14px;font-weight:500;color:var(--ink);transition:.2s}
+  nav a:hover,nav a.active{color:var(--sand-deep);font-weight:700}
+  .nav-cta{display:flex;align-items:center;gap:14px}
+  .burger{display:none;background:none;border:none;font-size:26px;color:var(--dark);cursor:pointer}
+
+  /* ============ HERO ============ */
+  .hero{background:var(--dark);color:var(--cream);padding:0;position:relative;overflow:hidden}
+  .hero::before{content:"R";position:absolute;font-weight:900;font-size:56vw;line-height:.8;color:rgba(250,248,245,.035);top:-6%;left:-4%;pointer-events:none}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;min-height:620px;padding:60px 0 0}
+  .hero-copy{padding-bottom:60px}
+  .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:2px;color:var(--sand);border:1px solid rgba(200,186,168,.45);border-radius:999px;padding:7px 16px;margin-bottom:24px}
+  .hero h1{font-size:clamp(32px,4.6vw,52px);font-weight:900;line-height:1.2;margin-bottom:20px}
+  .hero h1 .hl{color:var(--sand)}
+  .hero p.lead{color:rgba(250,248,245,.78);font-size:16.5px;max-width:520px;margin-bottom:34px}
+  .hero-btns{display:flex;gap:16px;flex-wrap:wrap}
+  .hero-visual{align-self:end;position:relative}
+  .hero-visual .ph{min-height:520px;border-radius:var(--radius) var(--radius) 0 0;background:
+      repeating-linear-gradient(45deg, rgba(200,186,168,.14) 0 14px, rgba(200,186,168,.07) 14px 28px);
+      border-color:rgba(200,186,168,.6);color:var(--sand)}
+  .hero-visual .ph .ph-txt{color:rgba(250,248,245,.75)}
+  .hero-badge{position:absolute;bottom:34px;right:-14px;background:var(--cream);color:var(--dark);border-radius:18px;padding:14px 20px;box-shadow:var(--shadow);font-size:12.5px;font-weight:700;line-height:1.45}
+  .hero-badge b{display:block;font-size:15px;font-weight:900;color:var(--sand-deep)}
+  .hero-strip{background:var(--dark-2);border-top:1px solid rgba(200,186,168,.18);position:relative}
+  .hero-strip .container{display:flex;justify-content:space-between;gap:20px;padding-top:22px;padding-bottom:22px;flex-wrap:wrap}
+  .strip-item{display:flex;align-items:center;gap:12px;font-size:13px;color:rgba(250,248,245,.85)}
+  .strip-item b{color:var(--sand);font-weight:800}
+  .strip-item .dot{width:38px;height:38px;border-radius:50%;background:rgba(200,186,168,.14);display:flex;align-items:center;justify-content:center;font-size:17px}
+
+  /* ============ WELCOME ============ */
+  .welcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .welcome-txt p{margin-bottom:18px;color:var(--ink-soft)}
+  .welcome-txt p b{color:var(--ink)}
+  .welcome-btns{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap}
+  .collage{position:relative;min-height:480px}
+  .collage .ph.main{position:absolute;inset:0 12% 18% 0;min-height:0}
+  .collage .quote-card{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:16px 20px;font-size:12.5px;max-width:250px;line-height:1.55}
+  .collage .quote-card .qmark{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:34px;color:var(--sand-deep);line-height:.6;display:block;margin-bottom:6px}
+  .collage .quote-card small{display:block;margin-top:8px;font-weight:700;color:var(--sand-deep)}
+  .collage .q1{bottom:6%;right:-6px}
+  .collage .q2{bottom:-24px;left:4%}
+
+  /* ============ TEAM ============ */
+  .team{background:var(--cream-2)}
+  .team-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  .team-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .team-card .ph{border-radius:0;border:none;border-bottom:2px dashed var(--sand-deep);min-height:300px}
+  .team-body{padding:28px 30px 32px}
+  .team-body h3{font-size:20px;font-weight:800;color:var(--dark);margin-bottom:4px}
+  .team-body .role{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--sand-deep);margin-bottom:14px}
+  .team-body p{font-size:13.5px;color:var(--ink-soft)}
+
+  /* ============ CTA BAND ============ */
+  .cta-band{padding:0}
+  .cta-card{background:var(--dark);border-radius:var(--radius);color:var(--cream);padding:56px 48px;text-align:center;position:relative;overflow:hidden}
+  .cta-card::before{content:"✦";position:absolute;font-size:220px;color:rgba(200,186,168,.06);top:-40px;left:20px}
+  .cta-card h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;margin-bottom:10px}
+  .cta-card h2 .hl{color:var(--sand)}
+  .cta-card p{color:rgba(250,248,245,.75);margin-bottom:30px}
+  .cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .cta-note{margin-top:18px;font-size:12px;color:rgba(250,248,245,.55)}
+
+  /* ============ TESTIMONIALS ============ */
+  .testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .testi-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .testi-card .ph{border-radius:0;border:none;border-bottom:2px dashed var(--sand-deep);min-height:210px}
+  .testi-body{padding:24px 26px 28px}
+  .testi-body .name{font-weight:800;color:var(--sand-deep);margin-bottom:8px;font-size:15px}
+  .testi-body p{font-size:13px;color:var(--ink-soft)}
+  .testi-cta{text-align:center;margin-top:44px}
+
+  /* ============ BEFORE / AFTER ============ */
+  .ba{background:var(--cream-2)}
+  .ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .ba-item{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1.05;background:#fff}
+  .ba-pane{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;font-weight:800;font-size:14px}
+  .ba-before{background:repeating-linear-gradient(45deg,#E2D9CA 0 14px,#D8CDBB 14px 28px)}
+  .ba-after{background:repeating-linear-gradient(45deg,#CFC2AC 0 14px,#C4B59C 14px 28px);clip-path:inset(0 0 0 50%)}
+  .ba-tag{position:absolute;top:12px;z-index:2;pointer-events:none;background:rgba(255,255,255,.88);color:#5C5344;font-size:11px;font-weight:800;border-radius:999px;padding:5px 14px;box-shadow:0 4px 12px rgba(26,26,26,.08)}
+  .ba-tag.t-before{left:12px}
+  .ba-tag.t-after{right:12px}
+  .ba-pane small{font-weight:500;font-size:11px;opacity:.8}
+  .ba-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:3;-webkit-appearance:none}
+  .ba-line{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--sand-deep);z-index:2;pointer-events:none}
+  .ba-line::after{content:"◂▸";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--sand-deep);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;box-shadow:var(--shadow);letter-spacing:-1px}
+  .ba-caption{position:absolute;bottom:12px;right:12px;z-index:2;background:rgba(26,26,26,.82);color:var(--cream);font-size:11px;font-weight:700;border-radius:999px;padding:5px 14px;pointer-events:none}
+
+  /* ============ ARTICLES ============ */
+  .articles-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .article-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .article-card .ph{border-radius:0;border:none;border-bottom:2px dashed var(--sand-deep);min-height:190px}
+  .article-body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+  .article-body h3{font-size:16px;font-weight:800;color:var(--dark);line-height:1.45;margin-bottom:10px}
+  .article-body p{font-size:12.5px;color:var(--ink-soft);flex:1}
+  .article-body .btn{margin-top:20px;justify-content:center;padding:11px 20px;font-size:13px}
+
+  /* ============ TECH ============ */
+  .tech{background:var(--dark);color:var(--cream);position:relative;overflow:hidden}
+  .tech::before{content:"FoLix";position:absolute;font-weight:900;font-size:18vw;color:rgba(250,248,245,.03);bottom:-6%;left:0;pointer-events:none;font-family:'Heebo'}
+  .tech .sec-title{color:var(--cream)}
+  .tech .sec-sub{color:rgba(250,248,245,.7)}
+  .tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .tech-card{background:rgba(250,248,245,.05);border:1px solid rgba(200,186,168,.25);border-radius:var(--radius);padding:32px 28px}
+  .tech-card .t-ico{width:52px;height:52px;border-radius:14px;background:var(--sand);color:var(--dark);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px}
+  .tech-card h3{font-size:17px;font-weight:800;margin-bottom:12px;color:var(--sand)}
+  .tech-card p{font-size:13px;color:rgba(250,248,245,.78)}
+  .tech-card p b{color:var(--cream)}
+  .tech-proof{margin-top:44px;text-align:center;font-size:13px;color:rgba(250,248,245,.6);max-width:720px;margin-inline:auto}
+  .tech-proof b{color:var(--sand)}
+
+  /* ============ FAQ ============ */
+  .faq-list{max-width:820px;margin:0 auto}
+  .faq-item{background:#fff;border-radius:16px;box-shadow:0 8px 24px rgba(26,26,26,.05);margin-bottom:14px;overflow:hidden}
+  .faq-item summary{list-style:none;cursor:pointer;padding:20px 26px;display:flex;align-items:center;justify-content:space-between;font-weight:700;font-size:14.5px;color:var(--dark)}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary .num{color:var(--sand-deep);margin-left:8px}
+  .faq-item summary .chev{transition:transform .25s;color:var(--sand-deep);font-size:13px}
+  .faq-item[open] summary .chev{transform:rotate(180deg)}
+  .faq-item[open] summary{color:var(--sand-deep)}
+  .faq-a{padding:0 26px 22px;font-size:13.5px;color:var(--ink-soft)}
+
+  /* ============ FOOTER ============ */
+  footer{background:var(--dark);color:var(--cream);padding:70px 0 0;position:relative}
+  .foot-logo{display:flex;flex-direction:column;align-items:center;gap:10px;margin-bottom:44px}
+  .foot-logo .logo-mark{width:64px;height:64px}
+  .foot-logo .logo-mark b{font-size:11px}
+  .foot-logo .logo-mark span{font-size:7px}
+  .foot-logo .logo-name{color:var(--cream);text-align:center}
+  .foot-cta{background:var(--cream);color:var(--ink);border-radius:var(--radius);padding:44px 40px;text-align:center;max-width:860px;margin:0 auto 60px}
+  .foot-cta h2{font-size:clamp(22px,3vw,30px);font-weight:900;color:var(--dark);margin-bottom:8px}
+  .foot-cta p{color:var(--ink-soft);margin-bottom:26px;font-size:14px}
+  .foot-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;max-width:860px;margin:0 auto;padding-bottom:50px}
+  .foot-col h4{font-size:15px;font-weight:800;margin-bottom:18px;color:var(--sand)}
+  .foot-col ul{list-style:none}
+  .foot-col li{margin-bottom:10px;font-size:13px;color:rgba(250,248,245,.8)}
+  .foot-col li a:hover{color:var(--sand)}
+  .foot-col li .ico{margin-left:8px}
+  .socials{display:flex;gap:14px;justify-content:center;padding-bottom:40px}
+  .socials a{width:46px;height:46px;border-radius:50%;background:rgba(250,248,245,.08);display:flex;align-items:center;justify-content:center;font-size:19px;transition:.25s}
+  .socials a:hover{background:var(--sand);color:var(--dark)}
+  .credits{border-top:1px solid rgba(250,248,245,.12);padding:20px 0;text-align:center;font-size:12px;color:rgba(250,248,245,.55)}
+  .credits b{color:var(--sand)}
+
+  /* WhatsApp floating */
+  .wa-float{position:fixed;bottom:26px;left:26px;z-index:200;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 12px 30px rgba(37,211,102,.4);transition:.25s}
+  .wa-float:hover{transform:scale(1.08)}
+
+  /* ============ RESPONSIVE ============ */
+  @media(max-width:980px){
+    .hero-grid{grid-template-columns:1fr;min-height:0}
+    .hero-visual .ph{min-height:340px}
+    .welcome-grid{grid-template-columns:1fr;gap:70px}
+    .team-grid,.testi-grid,.ba-grid,.articles-grid,.tech-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr;gap:40px;text-align:center}
+  }
+  @media(max-width:680px){
+    nav ul{position:fixed;inset:74px 0 auto 0;background:var(--cream);flex-direction:column;padding:26px;gap:20px;box-shadow:0 20px 40px rgba(0,0,0,.12);transform:translateY(-130%);transition:.3s;z-index:99}
+    nav ul.open{transform:translateY(0)}
+    .burger{display:block}
+    .nav-cta .btn{display:none}
+    .team-grid,.testi-grid,.ba-grid,.articles-grid,.tech-grid{grid-template-columns:1fr}
+    section{padding:60px 0}
+    .cta-card{padding:44px 26px}
+    .collage{min-height:380px}
+    .collage .q2{left:0}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="RiseHair TLV">
+      <img class="logo-img" src="assets/logo-risehair-circle-620.png" alt="RiseHair By ADT">
+      <span class="logo-name">RISEHAIR<small>TLV · By ADT</small></span>
+    </a>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="#top" class="active">עמוד הבית</a></li>
+        <li><a href="#about">אודות הקליניקה</a></li>
+        <li><a href="#tech">טיפול FoLix</a></li>
+        <li><a href="#results">לפני ואחרי</a></li>
+        <li><a href="#articles">מאמרים מקצועיים</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <!-- TODO: להחליף למספר וואטסאפ אמיתי -->
+      <a class="btn btn-dark" href="https://wa.me/972547781935" target="_blank" rel="noopener">לתיאום ייעוץ חינם <span class="arr">←</span></a>
+      <button class="burger" id="burger" aria-label="תפריט">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" style="padding:0">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">✦ חדש בישראל · טיפול לייזר להצמחת שיער</span>
+      <h1>הלייזר הראשון בעולם עם אישור FDA <span class="hl">להצמחת שיער</span></h1>
+      <p class="lead">רואה יותר שיער על הכרית מאשר במראה? אמרו לך שזה גנטי ואין מה לעשות? יש מה לעשות. 30 דקות של לייזר שמעיר את הזקיקים הרדומים, בלי מחטים ובלי כדורים. באישור FDA ומשרד הבריאות.</p>
+      <div class="hero-btns">
+        <a class="btn btn-sand" href="https://wa.me/972547781935" target="_blank" rel="noopener">לתיאום ייעוץ חינם <span class="arr">←</span></a>
+        <a class="btn btn-ghost-light" href="#tech">איך זה עובד <span class="arr">←</span></a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-wrap" data-asset="A1">
+        <img src="assets/instagram/consult-DRuDDVZjBC7-1.webp" alt="מטופל עם משקפי מגן לצד מכשיר FoLix בקליניקת RiseHair תל אביב">
+      </div>
+      <div class="hero-badge">
+        <b>אישור FDA + משרד הבריאות</b>
+        אין עוד לייזר בעולם שאושר להצמחת שיער
+      </div>
+    </div>
+  </div>
+  <div class="hero-strip">
+    <div class="container">
+      <div class="strip-item"><span class="dot">⏱</span><span><b>30 דקות</b> לטיפול, וחוזרים לשגרה באותו רגע</span></div>
+      <div class="strip-item"><span class="dot">🎯</span><span><b>4–6 טיפולים</b>, אחד כל 4 שבועות. זה כל הפרוטוקול</span></div>
+      <div class="strip-item"><span class="dot">🔬</span><span><b>120+ מטופלים</b> במחקר קליני, הרווארד וקורנל</span></div>
+      <div class="strip-item"><span class="dot">📍</span><span><b>בן יהודה 254</b>, תל אביב</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WELCOME ================= -->
+<section id="about">
+  <div class="container welcome-grid">
+    <div class="welcome-txt">
+      <div class="sec-head">
+        <h2 class="sec-title">ברוכים הבאים ל-RISEHAIR TLV</h2>
+      </div>
+      <p>FoLix הוא מכשיר לייזר שפותח במיוחד להצמחת שיער וטיפול בנשירה, של Lumenis, מענקיות הלייזר הרפואי בעולם. זה הלייזר הראשון שקיבל על זה אישור FDA, ו<b>הקליניקה שלנו בבן יהודה 254 היא הבית שלו בישראל</b>.</p>
+      <p>רוב מי שמגיע אלינו כבר ניסה הכל. ויטמינים, סרומים, PRP. אנחנו עובדים אחרת: <b>בלי מחטים ובלי כימיקלים</b>. הלייזר מעיר את הזקיקים הרדומים, והגוף עושה את העבודה בעצמו.</p>
+      <p>כל תהליך אצלנו מתחיל באבחון וספירת זקיקים, כי אי אפשר לטפל נכון במה שלא מדדו. ואם FoLix לא מתאים לך? נגיד לך גם את זה, ביושר. <b>האבחון והייעוץ חינם, בלי התחייבות.</b></p>
+      <div class="welcome-btns">
+        <a class="btn btn-dark" href="#team">עוד עלינו <span class="arr">←</span></a>
+        <a class="btn btn-ghost-dark" href="#testimonials">מטופלים משתפים <span class="arr">←</span></a>
+      </div>
+    </div>
+    <div class="collage">
+      <div class="collage-img" data-asset="A2">
+        <img src="assets/instagram/clinic-story-DUYe1XaDQeY-1.webp" alt="חזית קליניקת RISEHAIR, בן יהודה 254 תל אביב">
+      </div>
+      <div class="quote-card q1">
+        <span class="qmark">”</span>
+        אבחון וספירת זקיקים, בלי עלות ובלי התחייבות.
+        <small>השלב הראשון אצלנו · תמיד חינם</small>
+      </div>
+      <div class="quote-card q2">
+        <span class="qmark">”</span>
+        30 דקות לטיפול. בלי מחטים, בלי הרדמה, בלי ימי החלמה.
+        <small>FoLix® · אישור FDA ומשרד הבריאות</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section class="team" id="team">
+  <div class="container">
+    <div class="sec-head center">
+      <h2 class="sec-title center">הצוות שלנו</h2>
+    </div>
+    <div class="team-grid" style="grid-template-columns:minmax(0,560px);justify-content:center">
+      <div class="team-card">
+        <div class="article-media" data-asset="A3" style="min-height:300px">
+          <img src="assets/instagram/founder-lecture-DUQXShBDmgF.jpg" alt="איילת דן מרצה בכנס הבינלאומי של Lumenis בפריז" style="height:300px" loading="lazy">
+        </div>
+        <div class="team-body">
+          <h3>איילת דן</h3>
+          <div class="role">מייסדת RISEHAIR TLV · המפיצה הבלעדית של FoLix בישראל</div>
+          <p>האישה שהביאה את FoLix לישראל. מרצה בכנסים הבינלאומיים של Lumenis בפני מפיצים מכל אירופה, ומנהלת ADT, שמתמחה ביבוא וליווי של טכנולוגיות רפואה ואסתטיקה. הידע הזה יושב בקליניקה אחת: בן יהודה 254.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BAND ================= -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-card">
+      <h2>בוא נבדוק כמה השיער שלך <span class="hl">עוד יכול לצמוח</span></h2>
+      <p>הודעה בוואטסאפ, ספירת זקיקים בקליניקה, ותשובה כנה. בלי לחץ ובלי מסע מכירות.</p>
+      <div class="cta-actions">
+        <a class="btn btn-sand" href="https://wa.me/972547781935" target="_blank" rel="noopener">💬 לתיאום ייעוץ חינם בוואטסאפ <span class="arr">←</span></a>
+        <a class="btn btn-ghost-light" href="tel:+972547781935">📞 להתקשר אלינו</a>
+      </div>
+      <div class="cta-note">ייעוץ ראשוני חינם · ללא התחייבות</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section id="testimonials">
+  <div class="container">
+    <div class="sec-head center">
+      <h2 class="sec-title center">המומחים שמאחורי הטכנולוגיה</h2>
+      <p class="sec-sub">הרופאים שהובילו את המחקר הקליני של FoLix מסבירים איך זה עובד, ולידם מטופל אמיתי שלנו במילים שלו.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="card-media">
+          <iframe src="https://www.youtube-nocookie.com/embed/gMh1Ez59uww" title="Dr. Marc Avram on FoLix" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="testi-body">
+          <div class="name">ד"ר Marc Avram</div>
+          <p>דרמטולוג מוסמך, בוגר Harvard, מהמומחים המובילים בעולם לנשירת שיער. פרופסור קליני לדרמטולוגיה ב-Cornell Medical Center, ניו יורק. ממובילי המחקר הקליני של FoLix.</p>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="card-media">
+          <iframe src="https://www.youtube-nocookie.com/embed/JGQ2riC96l4" title="Dr. Neil Sadick on FoLix" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="testi-body">
+          <div class="name">ד"ר Neil Sadick</div>
+          <p>דרמטולוג בעל שם עולמי, חוקר טכנולוגיות מתקדמות לטיפול בנשירת שיער. פרופסור קליני לדרמטולוגיה ב-Cornell Medical College. שותף למחקר שפורסם ב-2025.</p>
+        </div>
+      </div>
+      <div class="testi-card">
+        <a class="card-media" href="https://www.instagram.com/reel/DZpW6x7kRCR/" target="_blank" rel="noopener" aria-label="לצפייה בעדות המלאה באינסטגרם" style="display:block;overflow:hidden">
+          <img src="assets/instagram/testimonial-cover-DZpW6x7kRCR.jpg" alt="מטופל RiseHair בטיפול שימור, חצי שנה אחרי סדרת 5 טיפולי FoLix" style="width:100%;height:210px;object-fit:cover;object-position:center 30%;display:block" loading="lazy">
+        </a>
+        <div class="testi-body">
+          <div class="name">מטופל שלנו, חצי שנה אחרי</div>
+          <p>סיים סדרה של 5 טיפולי FoLix, וחצי שנה אחר כך חזר אלינו לטיפול שימור: השיער נשאר במקום. בסרטון הוא מספר בעצמו איך זה הרגיש ומה השתנה. <a href="https://www.instagram.com/reel/DZpW6x7kRCR/" target="_blank" rel="noopener" style="color:var(--sand-deep);font-weight:700">לצפייה בעדות המלאה ←</a></p>
+        </div>
+      </div>
+    </div>
+    <div class="testi-cta">
+      <a class="btn btn-dark" href="https://wa.me/972547781935" target="_blank" rel="noopener">אני רוצה תוצאה כזאת <span class="arr">←</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BEFORE / AFTER ================= -->
+<section class="ba" id="results">
+  <div class="container">
+    <div class="sec-head center">
+      <h2 class="sec-title center">תמונה אחת שווה אלף מילים</h2>
+      <p class="sec-sub">גררו את הסליידר ותשפטו לבד. מטופלים שלנו מהקליניקה בתל אביב, בלי פילטרים ובלי קסמים.</p>
+    </div>
+    <div class="ba-grid">
+      <!-- 6 comparison sliders — מטופלים אמיתיים מהאינסטגרם של RiseHair TLV -->
+      <div class="ba-item" data-asset="A8">
+        <div class="ba-pane ba-before" style="background:url('assets/instagram/split/DUsrOmhDSgD-before.jpg') center/cover no-repeat"></div>
+        <div class="ba-pane ba-after" style="background:url('assets/instagram/split/DUsrOmhDSgD-after.jpg') center/cover no-repeat"></div>
+        <span class="ba-tag t-before">לפני</span>
+        <span class="ba-tag t-after">אחרי</span>
+        <div class="ba-line"></div>
+        <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="השוואת לפני ואחרי">
+        <div class="ba-caption">אחרי 2 טיפולים</div>
+      </div>
+      <div class="ba-item" data-asset="A9">
+        <div class="ba-pane ba-before" style="background:url('assets/instagram/split/DRuF8FlDKKk-before.jpg') center/cover no-repeat"></div>
+        <div class="ba-pane ba-after" style="background:url('assets/instagram/split/DRuF8FlDKKk-after.jpg') center/cover no-repeat"></div>
+        <span class="ba-tag t-before">לפני</span>
+        <span class="ba-tag t-after">אחרי</span>
+        <div class="ba-line"></div>
+        <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="השוואת לפני ואחרי">
+        <div class="ba-caption">אחרי 2 טיפולים · חודש אחד</div>
+      </div>
+      <div class="ba-item" data-asset="A10">
+        <div class="ba-pane ba-before" style="background:url('assets/instagram/split/DWGNsPJAaVW-before.jpg') center/cover no-repeat"></div>
+        <div class="ba-pane ba-after" style="background:url('assets/instagram/split/DWGNsPJAaVW-after.jpg') center/cover no-repeat"></div>
+        <span class="ba-tag t-before">לפני</span>
+        <span class="ba-tag t-after">אחרי</span>
+        <div class="ba-line"></div>
+        <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="השוואת לפני ואחרי">
+        <div class="ba-caption">אחרי 3 טיפולים</div>
+      </div>
+      <div class="ba-item" data-asset="A11">
+        <div class="ba-pane ba-before" style="background:url('assets/instagram/split/DWdrZ4RAatG-before.jpg') center/cover no-repeat"></div>
+        <div class="ba-pane ba-after" style="background:url('assets/instagram/split/DWdrZ4RAatG-after.jpg') center/cover no-repeat"></div>
+        <span class="ba-tag t-before">לפני</span>
+        <span class="ba-tag t-after">אחרי</span>
+        <div class="ba-line"></div>
+        <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="השוואת לפני ואחרי">
+        <div class="ba-caption">אחרי 3 טיפולים</div>
+      </div>
+      <div class="ba-item" data-asset="A12">
+        <div class="ba-pane ba-before" style="background:url('assets/instagram/split/DRPb7vgDFwn-before.jpg') center/cover no-repeat"></div>
+        <div class="ba-pane ba-after" style="background:url('assets/instagram/split/DRPb7vgDFwn-after.jpg') center/cover no-repeat"></div>
+        <span class="ba-tag t-before">לפני</span>
+        <span class="ba-tag t-after">אחרי</span>
+        <div class="ba-line"></div>
+        <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="השוואת לפני ואחרי">
+        <div class="ba-caption">אחרי 3 טיפולים</div>
+      </div>
+      <div class="ba-item" data-asset="A13">
+        <div class="ba-pane ba-before" style="background:url('assets/instagram/split/DSU9dzHjNi3-before.jpg') center/cover no-repeat"></div>
+        <div class="ba-pane ba-after" style="background:url('assets/instagram/split/DSU9dzHjNi3-after.jpg') center/cover no-repeat"></div>
+        <span class="ba-tag t-before">לפני</span>
+        <span class="ba-tag t-after">אחרי</span>
+        <div class="ba-line"></div>
+        <input type="range" class="ba-range" min="0" max="100" value="50" aria-label="השוואת לפני ואחרי">
+        <div class="ba-caption">מפרצים · אחרי 3 טיפולים</div>
+      </div>
+    </div>
+    <div class="ba-credit">כל התמונות מהעמוד שלנו באינסטגרם. מטופלים אמיתיים, בקצב אמיתי: שיער צומח זה תהליך, לא קסם.</div>
+  </div>
+</section>
+
+<!-- ================= ARTICLES ================= -->
+<section id="articles">
+  <div class="container">
+    <div class="sec-head center">
+      <h2 class="sec-title center">מאמרים מקצועיים</h2>
+    </div>
+    <div class="articles-grid">
+      <div class="article-card">
+        <div class="article-media" data-asset="A14">
+          <img src="assets/instagram/trichoscopy-DWDrHXIlJuA-1.webp" alt="אבחון טריכוסקופי וספירת זקיקים בזמן אמת בקליניקת RiseHair" loading="lazy">
+        </div>
+        <div class="article-body">
+          <h3>למה השיער מדלל, ומה באמת אפשר לעשות?</h3>
+          <p>אם אמרו לך ש"זה גנטי ואין מה לעשות", אולי פשוט לא בדקו נכון. מה מגלה ספירת זקיקים, ומתי הזמן הנכון להתחיל.</p>
+          <a class="btn btn-dark" href="https://wa.me/972547781935" target="_blank" rel="noopener">דברו איתנו על זה</a>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-media contain" data-asset="A15">
+          <img src="assets/folix/Group-1000004295.png" alt="מכשיר FoLix by Lumenis עם מסך הבקרה" loading="lazy">
+        </div>
+        <div class="article-body">
+          <h3>איך לייזר גורם לשיער לצמוח? FoLix בגובה העיניים</h3>
+          <p>מה קורה בקרקפת ב-30 הדקות האלה, למה זה לא כואב, ולמה דווקא לייזר הצליח איפה שכדורים נעצרו.</p>
+          <a class="btn btn-dark" href="https://wa.me/972547781935" target="_blank" rel="noopener">דברו איתנו על זה</a>
+        </div>
+      </div>
+      <div class="article-card">
+        <div class="article-media" data-asset="A16">
+          <img src="assets/article-treatment-options.png" alt="השוואת אפשרויות טיפול בנשירת שיער: תוספים, הזרקות ולייזר" loading="lazy">
+        </div>
+        <div class="article-body">
+          <h3>ניסית כבר הכל? בוא נעשה סדר</h3>
+          <p>ויטמינים, סרומים, PRP. מה כל אחד באמת עושה, ומה ההבדל כשמאחורי הטיפול עומדים אישור FDA ומחקר קליני שפורסם.</p>
+          <a class="btn btn-dark" href="https://wa.me/972547781935" target="_blank" rel="noopener">דברו איתנו על זה</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH ================= -->
+<section class="tech" id="tech">
+  <div class="container">
+    <div class="sec-head">
+      <h2 class="sec-title">הטכנולוגיה שמאחורי התוצאות</h2>
+      <p class="sec-sub">FoLix® by Lumenis. לא עוד גאדג'ט לשיער: מכשיר רפואי עם אישור FDA, אישור משרד הבריאות ומחקר קליני שפורסם.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <div class="t-ico">⚡</div>
+        <h3>לייזר פרקציונלי לא-אבלטיבי</h3>
+        <p>ובעברית: הלייזר יוצר אלפי נקודות גירוי זעירות בקרקפת, קטנות מכדי להרגיש, מדויקות מספיק כדי <b>להעיר זקיקים רדומים ולהחזיר אותם לעבודה</b>. זה הלייזר הראשון בעולם שקיבל על זה אישור FDA.</p>
+      </div>
+      <div class="tech-card">
+        <div class="t-ico">❄️</div>
+        <h3>FoliCool™ · טיפול ללא כאב</h3>
+        <p>קצה הטיפול מקורר כל הזמן, אז גם קרקפת רגישה עוברת את זה בקלות. <b>מגיעים עם ציפייה לכאב, יוצאים מופתעים.</b> בלי הרדמה ובלי ימי החלמה.</p>
+      </div>
+      <div class="tech-card">
+        <div class="t-ico">🔬</div>
+        <h3>מחקר קליני, לא הבטחות</h3>
+        <p>מחקר על <b>120+ מטופלים</b> בהובלת ד"ר Avram (Harvard) וד"ר Sadick (Cornell), שפורסם ב-2025 בכתב העת Lasers in Surgery and Medicine.</p>
+      </div>
+    </div>
+    <div class="tech-proof">
+      הפרוטוקול המלא: <b>4–6 טיפולים של 30 דקות</b>, אחד כל 4 שבועות, ותחזוקה 2–3 פעמים בשנה. מה מתאים לך? את זה קובעים בספירת זקיקים בקליניקה, לא בכתבה באינטרנט.
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head center">
+      <h2 class="sec-title center">שאלות ששואלים אותנו כל יום</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary><span><span class="num">1.</span> זה כואב?</span><span class="chev">▼</span></summary>
+        <div class="faq-a">רוב המטופלים מתארים תחושת חימום קלה בלבד. קצה ה-FoliCool™ מקרר את הקרקפת לאורך כל הטיפול, ולכן אין צורך בהרדמה. מגיעים עם ציפייה לכאב, יוצאים מופתעים.</div>
+      </details>
+      <details class="faq-item">
+        <summary><span><span class="num">2.</span> כמה טיפולים צריך ומתי רואים תוצאה?</span><span class="chev">▼</span></summary>
+        <div class="faq-a">הפרוטוקול המלא הוא 4 עד 6 טיפולים, אחד כל 4 שבועות. רוב המטופלים רואים שינוי כבר במהלך הסדרה, והתוצאה ממשיכה להשתפר גם אחריה. כדי לשמור עליה לאורך זמן: 2–3 טיפולי תחזוקה בשנה. שיער צומח זה תהליך, לא קסם.</div>
+      </details>
+      <details class="faq-item">
+        <summary><span><span class="num">3.</span> למי הטיפול מתאים?</span><span class="chev">▼</span></summary>
+        <div class="faq-a">לגברים ולנשים עם דילול, נשירה מוגברת או קרקפת שנחלשה, וגם למילוי מפרצים, עיבוי זקן וחיזוק גבות. בספירת הזקיקים בקליניקה רואים בדיוק מה מצב הקרקפת, ואז אומרים לך ביושר אם FoLix יעזור לך.</div>
+      </details>
+      <details class="faq-item">
+        <summary><span><span class="num">4.</span> צריך ימי החלמה אחרי הטיפול?</span><span class="chev">▼</span></summary>
+        <div class="faq-a">לא. הטיפול אורך כ-30 דקות וחוזרים לשגרה מיד. יכולה להופיע אדמומיות קלה שחולפת תוך שעות.</div>
+      </details>
+      <details class="faq-item">
+        <summary><span><span class="num">5.</span> במה זה שונה מכל מה שכבר ניסיתי?</span><span class="chev">▼</span></summary>
+        <div class="faq-a">רוב מה שניסית עד היום עובד מבחוץ: כדורים, תוספים, הזרקות. FoLix עובד על הזקיקים עצמם, בלי כימיקלים ובלי מחטים. וזה הלייזר היחיד בעולם עם אישור FDA להצמחת שיער, עם מחקר קליני שפורסם ב-2025.</div>
+      </details>
+      <details class="faq-item">
+        <summary><span><span class="num">6.</span> כמה זה עולה?</span><span class="chev">▼</span></summary>
+        <div class="faq-a">תלוי בך. המחיר נגזר מהפרוטוקול האישי, וזה נקבע רק אחרי ספירת זקיקים. בגלל זה השלב הראשון חינם ובלי התחייבות: יוצאים ממנו עם תמונה מלאה, כולל העלויות, ואז מחליטים בשקט.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="container">
+    <div class="foot-logo">
+      <img class="logo-img" src="assets/logo-risehair-circle-620.png" alt="RiseHair By ADT">
+      <span class="logo-name">RISEHAIR<small>TLV · By ADT</small></span>
+    </div>
+    <div class="foot-cta">
+      <h2>מוכנים להיפרד מהפחד להתקרח?</h2>
+      <p>אפשר גם פשוט לקפוץ להגיד שלום · בן יהודה 254, תל אביב · האבחון חינם</p>
+      <div class="cta-actions">
+        <a class="btn btn-dark" href="https://wa.me/972547781935" target="_blank" rel="noopener">💬 דברו איתנו בוואטסאפ <span class="arr">←</span></a>
+        <a class="btn btn-ghost-dark" href="tel:+972547781935">📞 054-778-1935</a>
+      </div>
+    </div>
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h4>ניווט באתר</h4>
+        <ul>
+          <li><a href="#top">◃ עמוד הבית</a></li>
+          <li><a href="#about">◃ אודות הקליניקה</a></li>
+          <li><a href="#tech">◃ טיפול FoLix</a></li>
+          <li><a href="#results">◃ לפני ואחרי</a></li>
+          <li><a href="#articles">◃ מאמרים מקצועיים</a></li>
+          <li><a href="#faq">◃ שאלות ותשובות</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>פרטי יצירת קשר</h4>
+        <ul>
+          <li><span class="ico">💬</span><a href="https://wa.me/972547781935" target="_blank" rel="noopener">להתחלת שיחת וואטסאפ לחצו כאן</a></li>
+          <li><span class="ico">📞</span><a href="tel:+972547781935">לתיאום פגישה: 054-778-1935</a></li>
+          <li><span class="ico">📷</span><a href="https://www.instagram.com/risehairtlv" target="_blank" rel="noopener">@risehairtlv</a></li>
+          <li><span class="ico">📍</span>בן יהודה 254, תל אביב</li>
+        </ul>
+      </div>
+    </div>
+    <div class="socials">
+      <a href="https://wa.me/972547781935" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+      <a href="https://www.instagram.com/risehairtlv" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+    </div>
+    <div class="credits">
+      RISEHAIR TLV · By ADT · כל הזכויות שמורות © 2026 · שיווק דיגיטלי: <b>OFFERZ</b>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/972547781935" target="_blank" rel="noopener" aria-label="וואטסאפ">💬</a>
+
+<script>
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('navMenu');
+  burger.addEventListener('click', () => menu.classList.toggle('open'));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
+
+  // Before/After sliders
+  document.querySelectorAll('.ba-item').forEach(item => {
+    const range = item.querySelector('.ba-range');
+    const after = item.querySelector('.ba-after');
+    const line = item.querySelector('.ba-line');
+    range.addEventListener('input', () => {
+      const v = range.value;
+      after.style.clipPath = `inset(0 0 0 ${v}%)`;
+      line.style.left = v + '%';
+    });
+  });
+
+  // Active nav highlight on scroll
+  const sections = [...document.querySelectorAll('section[id], footer[id]')];
+  const links = [...document.querySelectorAll('nav a')];
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY + 120;
+    let current = sections.filter(s => s.offsetTop <= y).pop();
+    links.forEach(l => l.classList.toggle('active', current && l.getAttribute('href') === '#' + current.id));
+  }, {passive:true});
+</script>
+</body>
+</html>
